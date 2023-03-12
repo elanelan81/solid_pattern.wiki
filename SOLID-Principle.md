@@ -6,6 +6,11 @@ Opposite of tight coupling is loose coupling and your code is considered as a go
 Loosely coupled classes minimize changes in your code, helps in making code more reusable, maintainable, flexible and stable. 
 Now let’s discuss one by one these principles
 
+Helps developers to break down complex problems into smaller manageable pieces.
+Helps developers to reduce the dependencies on code so that in the future if any one area of the code changes, it won’t impact the other area of the code.
+Helps developers to move tightly coupled code or components into a loosely coupled, flexible, and maintainable manner.
+
+
 1.Single Responsibility Principle (SRP)
 2.Open/Closed Principle
 3.Liskov’s Substitution Principle (LSP)
