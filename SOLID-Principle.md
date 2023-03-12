@@ -13,11 +13,11 @@ Helps developers to move tightly coupled code or components into a loosely coupl
 
 **Type:**
 
-1.Single Responsibility Principle (SRP) </br>
-2.Open/Closed Principle
-3.Liskov’s Substitution Principle (LSP)
-4.Interface Segregation Principle (ISP)
-5.Dependency Inversion Principle (DIP)
+1. Single Responsibility Principle (SRP) 
+2. Open/Closed Principle
+3. Liskov’s Substitution Principle (LSP)
+4. Interface Segregation Principle (ISP)
+5. Dependency Inversion Principle (DIP)
 
 **1. Single Responsibility Principle: **
 This principle states that “a class should have only one reason to change” which means every class should have a single responsibility or single job or single purpose.
